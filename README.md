@@ -23,7 +23,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/prashantkumar-chauhan-2870b6333/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/Prashant24-e"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://github.com/void-pr"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://leetcode.com/u/ManfromShadows/"><img src="https://img.shields.io/badge/LeetCode-Practice-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"></a>
 </p>
 
@@ -82,13 +82,13 @@
       <h3>🚀 DevFlow</h3>
       <p>Collaborative project-management platform. Working on backend foundations, request validation, and API quality.</p>
       <sub>JavaScript · Node.js · Express · Zod</sub>
-      <p><a href="https://github.com/Prashant24-e/DevFlow-Collaborative-Project-Management-Platform">Explore repository ↗</a></p>
+      <p><a href="https://github.com/void-pr/DevFlow-Collaborative-Project-Management-Platform">Explore repository ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>📈 MarketPulse</h3>
       <p>Data-oriented application project, built as a practical exercise in structuring a full-stack codebase.</p>
       <sub>JavaScript · React · Node.js</sub>
-      <p><a href="https://github.com/Prashant24-e/MarketPulse">Explore repository ↗</a></p>
+      <p><a href="https://github.com/void-pr/MarketPulse">Explore repository ↗</a></p>
     </td>
   </tr>
   <tr>
@@ -96,13 +96,13 @@
       <h3>🤖 AskBuddy</h3>
       <p>Generative AI Q&amp;A chatbot with conversation-history management.</p>
       <sub>Python · Streamlit · LangChain · Google Gemini</sub>
-      <p><a href="https://github.com/Prashant24-e/GenAi_ChatBot">Explore repository ↗</a></p>
+      <p><a href="https://github.com/void-pr/GenAi_ChatBot">Explore repository ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🔄 B2B Traffic Attribution Pipeline</h3>
       <p>Data engineering project focused on the foundations of a traffic-attribution pipeline.</p>
       <sub>Data Engineering · Python · SQL</sub>
-      <p><a href="https://github.com/Prashant24-e/b2b-traffic-attribution-pipeline">Explore repository ↗</a></p>
+      <p><a href="https://github.com/void-pr/b2b-traffic-attribution-pipeline">Explore repository ↗</a></p>
     </td>
   </tr>
 </table>
@@ -111,10 +111,10 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Prashant24-e&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=A3B8CC&icon_color=38BDF8&rank_icon=github" alt="GitHub statistics">
-<img height="165" src="https://streak-stats.demolab.com/?user=Prashant24-e&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakNum=38BDF8&sideLabels=A3B8CC&sideNums=38BDF8&dates=A3B8CC" alt="GitHub contribution streak">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=void-pr&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=A3B8CC&icon_color=38BDF8&rank_icon=github" alt="GitHub statistics">
+<img height="165" src="https://streak-stats.demolab.com/?user=void-pr&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakNum=38BDF8&sideLabels=A3B8CC&sideNums=38BDF8&dates=A3B8CC" alt="GitHub contribution streak">
 
-<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashant24-e&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=A3B8CC" alt="Most used languages">
+<img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=void-pr&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=A3B8CC" alt="Most used languages">
 
 </div>
 
@@ -132,9 +132,9 @@
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prashant24-e&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph">
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=void-pr&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph">
 
-<img src="https://raw.githubusercontent.com/Prashant24-e/Prashant24-e/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation">
+<img src="https://raw.githubusercontent.com/void-pr/void-pr/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation">
 
 </div>
 
