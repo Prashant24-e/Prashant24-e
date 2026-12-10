@@ -112,7 +112,7 @@
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Prashant24-e&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=A3B8CC&icon_color=38BDF8&rank_icon=github" alt="GitHub statistics">
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Prashant24-e&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakNum=38BDF8&sideLabels=A3B8CC&sideNums=38BDF8&dates=A3B8CC" alt="GitHub contribution streak">
+<img height="165" src="https://streak-stats.demolab.com/?user=Prashant24-e&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakNum=38BDF8&sideLabels=A3B8CC&sideNums=38BDF8&dates=A3B8CC" alt="GitHub contribution streak">
 
 <img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prashant24-e&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=A3B8CC" alt="Most used languages">
 
@@ -131,6 +131,8 @@
 ## <code>06 / CONTRIBUTION_ACTIVITY</code>
 
 <div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Prashant24-e&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph">
 
 <img src="https://raw.githubusercontent.com/Prashant24-e/Prashant24-e/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation">
 
